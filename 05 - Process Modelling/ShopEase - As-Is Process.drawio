@@ -1,0 +1,83 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="WtnfPxqQ1RavHjEpYksc">
+    <mxGraphModel dx="1607" dy="2048" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" background="light-dark(#E6E6E6,#121212)" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hhisNFTvGUtfYvlqC4JO-50" edge="1" parent="1" source="hhisNFTvGUtfYvlqC4JO-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="hhisNFTvGUtfYvlqC4JO-19" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hhisNFTvGUtfYvlqC4JO-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="Start" vertex="1">
+          <mxGeometry height="80" width="80" x="180" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="hhisNFTvGUtfYvlqC4JO-14" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points" />
+            <mxPoint x="219.5" y="210" as="sourcePoint" />
+            <mxPoint x="219.5" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hhisNFTvGUtfYvlqC4JO-25" edge="1" parent="1" source="hhisNFTvGUtfYvlqC4JO-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="220" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hhisNFTvGUtfYvlqC4JO-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Order dispatched" vertex="1">
+          <mxGeometry height="40" width="260" x="90" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="hhisNFTvGUtfYvlqC4JO-22" edge="1" parent="1" source="hhisNFTvGUtfYvlqC4JO-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="220" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hhisNFTvGUtfYvlqC4JO-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Customer places order" vertex="1">
+          <mxGeometry height="40" width="260" x="90" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="hhisNFTvGUtfYvlqC4JO-38" edge="1" parent="1" source="hhisNFTvGUtfYvlqC4JO-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="220" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hhisNFTvGUtfYvlqC4JO-27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Customer waits without clear tracking" vertex="1">
+          <mxGeometry height="40" width="260" x="90" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="hhisNFTvGUtfYvlqC4JO-32" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="End" vertex="1">
+          <mxGeometry height="80" width="80" x="180" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="hhisNFTvGUtfYvlqC4JO-35" edge="1" parent="1" source="hhisNFTvGUtfYvlqC4JO-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="hhisNFTvGUtfYvlqC4JO-17" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hhisNFTvGUtfYvlqC4JO-34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="ShopEase Processes the order" vertex="1">
+          <mxGeometry height="40" width="260" x="90" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="hhisNFTvGUtfYvlqC4JO-37" edge="1" parent="1" source="hhisNFTvGUtfYvlqC4JO-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="hhisNFTvGUtfYvlqC4JO-27" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hhisNFTvGUtfYvlqC4JO-36" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Delivery partner transports order" vertex="1">
+          <mxGeometry height="40" width="260" x="90" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="hhisNFTvGUtfYvlqC4JO-51" edge="1" parent="1" source="hhisNFTvGUtfYvlqC4JO-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="hhisNFTvGUtfYvlqC4JO-49" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hhisNFTvGUtfYvlqC4JO-46" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Support checks order information" vertex="1">
+          <mxGeometry height="40" width="260" x="90" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="hhisNFTvGUtfYvlqC4JO-48" edge="1" parent="1" source="hhisNFTvGUtfYvlqC4JO-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="hhisNFTvGUtfYvlqC4JO-46" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hhisNFTvGUtfYvlqC4JO-47" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Customer contacts support" vertex="1">
+          <mxGeometry height="40" width="260" x="90" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="hhisNFTvGUtfYvlqC4JO-52" edge="1" parent="1" source="hhisNFTvGUtfYvlqC4JO-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="hhisNFTvGUtfYvlqC4JO-32" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hhisNFTvGUtfYvlqC4JO-49" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Support responds to customer" vertex="1">
+          <mxGeometry height="40" width="260" x="90" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="hhisNFTvGUtfYvlqC4JO-54" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#333333;" value="&lt;h2&gt;&lt;font style=&quot;&quot; face=&quot;Arial&quot;&gt;ShopEase&amp;nbsp; - As-Is Order-Tracking Process&lt;/font&gt;&lt;/h2&gt;" vertex="1">
+          <mxGeometry height="30" width="390" x="35" y="-30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
